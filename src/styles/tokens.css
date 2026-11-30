@@ -1,0 +1,32 @@
+:root {
+  /* Surface Hierarchy */
+  --bg-void: #0D0D0D;
+  --bg-panel: #101010;
+  --bg-card: #161616;
+  --bg-card-elevated: #1A1A1A;
+  --bg-terminal: #0A0A0A;
+  --bg-true-black: #000000;
+
+  /* Accent (~5% disciplined usage) */
+  --accent-volt: #FFFE00;
+  --accent-volt-dim: rgba(255, 254, 0, 0.14);
+  --accent-volt-glow: rgba(255, 254, 0, 0.24);
+
+  /* Borders */
+  --border-default: #242424;
+  --border-hover: #2E2E2E;
+
+  /* Typography */
+  --text-primary: #F2F2ED;
+  --text-secondary: #A0A09A;
+  --text-muted: #707070;
+
+  /* Font Families */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion Timing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+}

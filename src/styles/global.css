@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: var(--bg-void);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #2E2E2E #0D0D0D;
+  }
+
+  body {
+    background-color: var(--bg-void);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+
+  /* Custom cursor enabled only on fine-pointer non-touch devices */
+  @media (hover: hover) and (pointer: fine) {
+    body.has-custom-cursor,
+    body.has-custom-cursor a,
+    body.has-custom-cursor button,
+    body.has-custom-cursor [role='button'] {
+      cursor: none;
+    }
+  }
+
+  ::selection {
+    background-color: var(--accent-volt);
+    color: var(--bg-true-black);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid var(--accent-volt);
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle film texture matching cinematic editorial surface */
+.editorial-grain {
+  background-image: radial-gradient(rgba(242, 242, 237, 0.035) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+/* Clipping mask typography reveal helper */
+.mask-clip {
+  overflow: hidden;
+  display: block;
+}
+
+/* Scrollbar styling for WebKit */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-hover);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-volt);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
